@@ -22,9 +22,11 @@ defineProps<{ points: number }>()
 }
 
 .value {
-  font-size: 48px;
+  font-size: clamp(28px, 9vw, 48px);
   font-weight: 700;
   line-height: 1;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 }
 
 .label {
